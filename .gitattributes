@@ -1,0 +1,4 @@
+# Public repository: content, not code. Keep the language bar from showing
+# the publication tooling as the project's language.
+*.md linguist-documentation
+scripts/** linguist-vendored
