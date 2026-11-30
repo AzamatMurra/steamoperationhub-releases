@@ -2,3 +2,4 @@
 # the publication tooling as the project's language.
 *.md linguist-documentation
 scripts/** linguist-vendored
+*.ts linguist-detectable=false
